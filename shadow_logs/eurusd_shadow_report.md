@@ -1,6 +1,6 @@
 # EUR/USD Frozen A/B/E Shadow Holdout
 
-Generated UTC: `2026-11-28T06:16:37.745384+00:00`
+Generated UTC: `2026-12-01T14:14:22.116832+00:00`
 
 Stage: **COLLECTING**
 
@@ -16,7 +16,7 @@ Eligible observations: **10**
 
 - 5D: 10
 - 20D: 10
-- 60D: 0
+- 60D: 2
 
 ## B — absolute and relative Direction evidence
 
@@ -43,7 +43,7 @@ Eligible observations: **10**
 ## Gate
 
 - ✅ **Infrastructure** — Frozen model/core/config integrity: `OK`
-- ❌ **Infrastructure** — Source-health OK rate >= 95%: `16.7%`
+- ❌ **Infrastructure** — Source-health OK rate >= 95%: `16.4%`
 - ⏳ **B Absolute Direction** — B absolute IC20 > 0: `-0.745`
 - ⏳ **B Absolute Direction** — B absolute IC60 > 0: `n/a`
 - ⏳ **B Relative Direction** — B IC20 > Current and bootstrap P >= 75%: `n/a`
