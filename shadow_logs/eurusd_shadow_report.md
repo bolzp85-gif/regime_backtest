@@ -1,6 +1,6 @@
 # EUR/USD Frozen A/B/E Shadow Holdout
 
-Generated UTC: `2026-12-03T23:44:39.552150+00:00`
+Generated UTC: `2026-12-04T12:55:51.161958+00:00`
 
 Stage: **COLLECTING**
 
@@ -16,7 +16,7 @@ Eligible observations: **10**
 
 - 5D: 10
 - 20D: 10
-- 60D: 4
+- 60D: 5
 
 ## B — absolute and relative Direction evidence
 
