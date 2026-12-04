@@ -1,6 +1,6 @@
 # S&P 500 Current-only Risk-State Future Shadow
 
-Generated UTC: `2026-12-03T23:19:46.345839+00:00`
+Generated UTC: `2026-12-04T12:32:56.644971+00:00`
 
 Stage: **COLLECTING**
 
