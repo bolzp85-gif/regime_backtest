@@ -1,4 +1,4 @@
 horizon,matured_observations,current_ic,model_d_ic,ic_delta_d_minus_current,current_direction_accuracy,current_direction_signals,current_direction_correct,model_d_direction_accuracy,model_d_direction_signals,model_d_direction_correct,current_nonoverlap_phase_median_ic,model_d_nonoverlap_phase_median_ic,nonoverlap_phases_available,bootstrap_prob_delta_positive,bootstrap_ci_low,bootstrap_ci_high
-5D,58,0.010550924359408164,-0.006305946045710419,-0.016856870405118584,0.5652173913043478,23,13,0.68,25,17,-0.05454545454545456,-0.013986013986013986,5,,,
-20D,43,0.010570824524312895,0.08064028994261553,0.07006946541830264,0.4,10,4,0.4,10,4,,,0,,,
+5D,58,0.007228767418253407,-0.009505060137192779,-0.016733827555446185,0.5652173913043478,23,13,0.68,25,17,-0.05454545454545456,-0.006993006993006993,5,,,
+20D,43,0.007097553609181516,0.07822410147991543,0.07112654787073391,0.4,10,4,0.4,10,4,,,0,,,
 60D,5,,,,0.0,2,0,0.0,2,0,,,0,,,
