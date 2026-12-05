@@ -1,6 +1,6 @@
 # Nasdaq 100 Current-only Risk-State Future Shadow
 
-Generated UTC: `2026-12-04T11:43:21.645457+00:00`
+Generated UTC: `2026-12-05T04:48:01.633397+00:00`
 
 Stage: **COLLECTING**
 
@@ -29,7 +29,7 @@ Matured 20D observations: **37**
 ## Gate
 
 - ✅ **Infrastructure** — Frozen model/core/config integrity: `OK`
-- ❌ **Infrastructure** — Source-health OK rate >=95%: `82.8%`
+- ❌ **Infrastructure** — Source-health OK rate >=95%: `81.4%`
 - ⏳ **Current Risk-State** — Absolute Stress AUC >=0.60: `0.618`
 - ⏳ **Current Risk-State** — Phase-median Stress AUC >=0.55: `n/a`
 - ⏳ **Current Risk-State** — Stressrate Score<=40 minus Score>=60 >=5pp: `+13.3%`
