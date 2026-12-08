@@ -1,6 +1,6 @@
 # Gold D1 + V1 Dual-Output Future Shadow
 
-Generated UTC: `2026-12-05T04:46:27.951629+00:00`
+Generated UTC: `2026-12-08T08:38:38.445923+00:00`
 
 Stage: **COLLECTING**
 
@@ -10,30 +10,30 @@ Shadow start: **2026-09-13**
 
 ## D1 Direction Context
 
-- Matured 20D: **39**
-- IC20: `-0.695`
+- Matured 20D: **41**
+- IC20: `-0.702`
 - Direction20: `100.0%`
 - Extreme signals: **30**
 
 ## V1 Volatility-State
 
-- Matured 20D: **39**
-- High-Vol AUC: `0.417`
+- Matured 20D: **41**
+- High-Vol AUC: `0.462`
 - Phase-median AUC: `n/a`
-- Q20-Q80 High-Vol gap: `-25.0%`
-- Score vs lower FwdVol: `-0.196`
+- Q20-Q80 High-Vol gap: `-11.1%`
+- Score vs lower FwdVol: `-0.100`
 
 ## Gates
 
 - ✅ **Infrastructure** — Frozen core/spec integrity: `OK`
-- ⏳ **D1 Direction** — D1 IC20 >= +0.05: `-0.695`
+- ⏳ **D1 Direction** — D1 IC20 >= +0.05: `-0.702`
 - ⏳ **D1 Direction** — D1 Direction20 >=50%: `100.0%`
 - ⏳ **D1 Direction** — Enough extreme D1 signals: `30 / 30`
 - ⏳ **D1 Direction** — Positive IC in >=50% complete 60-observation blocks: `n/a · blocks=0`
-- ⏳ **V1 Volatility** — V1 High-Vol AUC >=0.60: `0.417`
+- ⏳ **V1 Volatility** — V1 High-Vol AUC >=0.60: `0.462`
 - ⏳ **V1 Volatility** — V1 phase-median AUC >=0.55: `n/a`
-- ⏳ **V1 Volatility** — V1 Q20-Q80 High-Vol gap >=5pp: `-25.0%`
-- ⏳ **V1 Volatility** — V1 score relates >=+0.10 to lower future volatility: `-0.196`
+- ⏳ **V1 Volatility** — V1 Q20-Q80 High-Vol gap >=5pp: `-11.1%`
+- ⏳ **V1 Volatility** — V1 score relates >=+0.10 to lower future volatility: `-0.100`
 - ⏳ **V1 Volatility** — AUC >0.50 in >=50% complete 60-observation blocks: `n/a · blocks=0`
 
 ## Interpretation
