@@ -1,6 +1,6 @@
 # S&P 500 Current-only Risk-State Future Shadow
 
-Generated UTC: `2026-12-05T05:42:29.329599+00:00`
+Generated UTC: `2026-12-08T09:28:34.230563+00:00`
 
 Stage: **COLLECTING**
 
@@ -8,17 +8,17 @@ Verdict: **NO_DECISION_COLLECTING**
 
 Shadow start: **2026-09-12**
 
-Matured 20D observations: **38**
+Matured 20D observations: **39**
 
 ## Absolute Risk-State metrics
 
-- Stress AUC: `0.693`
+- Stress AUC: `0.711`
 - Phase-median AUC: `n/a`
-- Score<=40 stress rate: `58.8%`
+- Score<=40 stress rate: `61.1%`
 - Score>=60 stress rate: `n/a`
 - Stress-rate gap: `n/a`
-- Score vs lower FwdVol: `+0.614`
-- Score vs better FwdMAE: `+0.358`
+- Score vs lower FwdVol: `+0.627`
+- Score vs better FwdMAE: `+0.387`
 
 ## Descriptive early-warning episodes
 
@@ -29,12 +29,12 @@ Matured 20D observations: **38**
 ## Gate
 
 - ✅ **Infrastructure** — Frozen model/core/config integrity: `OK`
-- ❌ **Infrastructure** — Source-health OK rate >=95%: `83.1%`
-- ⏳ **Current Risk-State** — Absolute Stress AUC >=0.60: `0.693`
+- ❌ **Infrastructure** — Source-health OK rate >=95%: `81.7%`
+- ⏳ **Current Risk-State** — Absolute Stress AUC >=0.60: `0.711`
 - ⏳ **Current Risk-State** — Phase-median Stress AUC >=0.55: `n/a`
 - ⏳ **Current Risk-State** — Stressrate Score<=40 minus Score>=60 >=5pp: `n/a`
-- ⏳ **Current Risk-State** — Higher score relates to lower forward realized volatility: `+0.614`
-- ⏳ **Current Risk-State** — Higher score relates to better forward MAE: `+0.358`
+- ⏳ **Current Risk-State** — Higher score relates to lower forward realized volatility: `+0.627`
+- ⏳ **Current Risk-State** — Higher score relates to better forward MAE: `+0.387`
 - ⏳ **Time-block Stability** — AUC >0.50 in >=50% of complete 60-observation blocks: `n/a · blocks=0`
 - ⏳ **Time-block Stability** — Positive stress-gap in >=50% of complete 60-observation blocks: `n/a · blocks=0`
 
