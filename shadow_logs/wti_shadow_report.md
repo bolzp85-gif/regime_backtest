@@ -1,6 +1,6 @@
 # WTI Shadow Holdout Evaluation
 
-Generated UTC: `2026-12-11T12:22:40.645279+00:00`
+Generated UTC: `2026-12-12T12:31:07.944495+00:00`
 
 Stage: **COLLECTING**
 
@@ -18,7 +18,7 @@ Eligible observations: **68**
 
 | Horizon | Current IC | Model D IC | Δ D−Current | Current Direction | Model D Direction | D Signals | Bootstrap P(Δ>0) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 5D | +0.060 | +0.059 | -0.001 | 60.7% | 70.0% | 30 | n/a |
+| 5D | +0.058 | +0.056 | -0.001 | 60.7% | 70.0% | 30 | n/a |
 | 20D | +0.059 | +0.117 | +0.058 | 57.1% | 60.0% | 15 | n/a |
 | 60D | n/a | n/a | n/a | 0.0% | 0.0% | 6 | n/a |
 
