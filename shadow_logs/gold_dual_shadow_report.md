@@ -1,6 +1,6 @@
 # Gold D1 + V1 Dual-Output Future Shadow
 
-Generated UTC: `2026-12-11T12:21:25.240943+00:00`
+Generated UTC: `2026-12-12T12:30:36.696452+00:00`
 
 Stage: **COLLECTING**
 
@@ -11,7 +11,7 @@ Shadow start: **2026-09-13**
 ## D1 Direction Context
 
 - Matured 20D: **44**
-- IC20: `-0.660`
+- IC20: `-0.663`
 - Direction20: `100.0%`
 - Extreme signals: **31**
 
@@ -26,7 +26,7 @@ Shadow start: **2026-09-13**
 ## Gates
 
 - ✅ **Infrastructure** — Frozen core/spec integrity: `OK`
-- ⏳ **D1 Direction** — D1 IC20 >= +0.05: `-0.660`
+- ⏳ **D1 Direction** — D1 IC20 >= +0.05: `-0.663`
 - ⏳ **D1 Direction** — D1 Direction20 >=50%: `100.0%`
 - ⏳ **D1 Direction** — Enough extreme D1 signals: `31 / 30`
 - ⏳ **D1 Direction** — Positive IC in >=50% complete 60-observation blocks: `n/a · blocks=0`
