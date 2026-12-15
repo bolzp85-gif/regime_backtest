@@ -1,6 +1,6 @@
 role,criterion,applicable,passed,value
 Infrastructure,Frozen model/core/config integrity,True,True,OK
-Infrastructure,Source-health OK rate >= 95%,True,False,14.3%
+Infrastructure,Source-health OK rate >= 95%,True,False,14.1%
 B Absolute Direction,B absolute IC20 > 0,False,False,-0.745
 B Absolute Direction,B absolute IC60 > 0,False,False,-0.636
 B Relative Direction,B IC20 > Current and bootstrap P >= 75%,False,False,n/a
