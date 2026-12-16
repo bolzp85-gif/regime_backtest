@@ -1,10 +1,10 @@
 group,criterion,applicable,passed,value
 Infrastructure,Frozen model/core/config integrity,True,True,OK
-Infrastructure,Source-health OK rate >=95%,True,False,73.8%
-Current Risk-State,Absolute Stress AUC >=0.60,False,True,0.697
+Infrastructure,Source-health OK rate >=95%,True,False,72.7%
+Current Risk-State,Absolute Stress AUC >=0.60,False,True,0.704
 Current Risk-State,Phase-median Stress AUC >=0.55,False,False,n/a
-Current Risk-State,Stressrate Score<=40 minus Score>=60 >=5pp,False,True,+19.7%
-Current Risk-State,Higher score relates to lower forward realized volatility,False,True,+0.710
-Current Risk-State,Higher score relates to better forward MAE,False,True,+0.163
+Current Risk-State,Stressrate Score<=40 minus Score>=60 >=5pp,False,True,+20.3%
+Current Risk-State,Higher score relates to lower forward realized volatility,False,True,+0.712
+Current Risk-State,Higher score relates to better forward MAE,False,True,+0.143
 Time-block Stability,AUC >0.50 in >=50% of complete 60-observation blocks,False,False,n/a · blocks=0
 Time-block Stability,Positive stress-gap in >=50% of complete 60-observation blocks,False,False,n/a · blocks=0
