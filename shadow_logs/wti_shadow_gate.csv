@@ -1,7 +1,7 @@
 criterion,passed,value
 Freeze integrity: expected Model-D version only,True,WTI_MODEL_D_FROZEN_2026-09-02_v1
 Source-health OK rate >= 95%,False,93.4%
-Model D 20D IC > Current 20D IC,True,D +0.185 vs Current +0.132
-Model D absolute 20D IC > 0,True,+0.185
+Model D 20D IC > Current 20D IC,True,D +0.156 vs Current +0.103
+Model D absolute 20D IC > 0,True,+0.156
 Model D Direction 20D >= 50% with at least 20 extreme signals,False,66.7%; signals=18
 Model D Stress AUC >= 0.55 and >= Current with adequate event/non-event counts,False,"D 0.492 vs Current 0.483; events=25, non-events=26"
