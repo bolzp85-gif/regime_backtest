@@ -1,6 +1,6 @@
 # Nasdaq 100 Current-only Risk-State Future Shadow
 
-Generated UTC: `2026-12-18T02:50:14.802787+00:00`
+Generated UTC: `2026-12-19T02:46:12.561638+00:00`
 
 Stage: **COLLECTING**
 
@@ -8,17 +8,17 @@ Verdict: **NO_DECISION_COLLECTING**
 
 Shadow start: **2026-09-13**
 
-Matured 20D observations: **46**
+Matured 20D observations: **47**
 
 ## Absolute Risk-State metrics
 
-- Stress AUC: `0.712`
+- Stress AUC: `0.667`
 - Phase-median AUC: `n/a`
-- Score<=40 stress rate: `87.5%`
+- Score<=40 stress rate: `84.0%`
 - Score>=60 stress rate: `66.7%`
-- Stress-rate gap: `+20.8%`
-- Score vs lower FwdVol: `+0.716`
-- Score vs better FwdMAE: `+0.123`
+- Stress-rate gap: `+17.3%`
+- Score vs lower FwdVol: `+0.721`
+- Score vs better FwdMAE: `+0.100`
 
 ## Descriptive early-warning episodes
 
@@ -29,12 +29,12 @@ Matured 20D observations: **46**
 ## Gate
 
 - ✅ **Infrastructure** — Frozen model/core/config integrity: `OK`
-- ❌ **Infrastructure** — Source-health OK rate >=95%: `70.6%`
-- ⏳ **Current Risk-State** — Absolute Stress AUC >=0.60: `0.712`
+- ❌ **Infrastructure** — Source-health OK rate >=95%: `69.6%`
+- ⏳ **Current Risk-State** — Absolute Stress AUC >=0.60: `0.667`
 - ⏳ **Current Risk-State** — Phase-median Stress AUC >=0.55: `n/a`
-- ⏳ **Current Risk-State** — Stressrate Score<=40 minus Score>=60 >=5pp: `+20.8%`
-- ⏳ **Current Risk-State** — Higher score relates to lower forward realized volatility: `+0.716`
-- ⏳ **Current Risk-State** — Higher score relates to better forward MAE: `+0.123`
+- ⏳ **Current Risk-State** — Stressrate Score<=40 minus Score>=60 >=5pp: `+17.3%`
+- ⏳ **Current Risk-State** — Higher score relates to lower forward realized volatility: `+0.721`
+- ⏳ **Current Risk-State** — Higher score relates to better forward MAE: `+0.100`
 - ⏳ **Time-block Stability** — AUC >0.50 in >=50% of complete 60-observation blocks: `n/a · blocks=0`
 - ⏳ **Time-block Stability** — Positive stress-gap in >=50% of complete 60-observation blocks: `n/a · blocks=0`
 
