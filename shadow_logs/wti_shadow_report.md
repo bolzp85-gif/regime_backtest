@@ -1,6 +1,6 @@
 # WTI Shadow Holdout Evaluation
 
-Generated UTC: `2026-12-19T02:45:50.403335+00:00`
+Generated UTC: `2026-12-22T04:25:24.547828+00:00`
 
 Stage: **COLLECTING**
 
@@ -10,31 +10,31 @@ Eligible observations: **72**
 
 ## Matured outcomes
 
-- 5D: 66
-- 20D: 53
-- 60D: 14
+- 5D: 67
+- 20D: 54
+- 60D: 15
 
 ## Horizon metrics
 
 | Horizon | Current IC | Model D IC | Δ D−Current | Current Direction | Model D Direction | D Signals | Bootstrap P(Δ>0) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 5D | +0.030 | +0.030 | +0.000 | 61.3% | 69.7% | 33 | n/a |
-| 20D | +0.083 | +0.133 | +0.051 | 66.7% | 70.0% | 20 | n/a |
-| 60D | -0.560 | -0.552 | +0.009 | 0.0% | 0.0% | 6 | n/a |
+| 5D | +0.003 | +0.002 | -0.000 | 59.4% | 67.6% | 34 | n/a |
+| 20D | +0.069 | +0.119 | +0.049 | 68.4% | 71.4% | 21 | n/a |
+| 60D | -0.550 | -0.539 | +0.011 | 0.0% | 0.0% | 6 | n/a |
 
 ## Risk-state metrics
 
-- Current Stress AUC 20D: 0.449
-- Model D Stress AUC 20D: 0.457
+- Current Stress AUC 20D: 0.433
+- Model D Stress AUC 20D: 0.441
 
 ## Pre-registered evaluation gate
 
 - ✅ Freeze integrity: expected Model-D version only: `WTI_MODEL_D_FROZEN_2026-09-02_v1`
-- ❌ Source-health OK rate >= 95%: `92.3%`
-- ✅ Model D 20D IC > Current 20D IC: `D +0.133 vs Current +0.083`
-- ✅ Model D absolute 20D IC > 0: `+0.133`
-- ✅ Model D Direction 20D >= 50% with at least 20 extreme signals: `70.0%; signals=20`
-- ❌ Model D Stress AUC >= 0.55 and >= Current with adequate event/non-event counts: `D 0.457 vs Current 0.449; events=25, non-events=28`
+- ❌ Source-health OK rate >= 95%: `91.1%`
+- ✅ Model D 20D IC > Current 20D IC: `D +0.119 vs Current +0.069`
+- ✅ Model D absolute 20D IC > 0: `+0.119`
+- ✅ Model D Direction 20D >= 50% with at least 20 extreme signals: `71.4%; signals=21`
+- ❌ Model D Stress AUC >= 0.55 and >= Current with adequate event/non-event counts: `D 0.441 vs Current 0.433; events=25, non-events=29`
 
 ## Verdict: **NO_DECISION_COLLECTING**
 
