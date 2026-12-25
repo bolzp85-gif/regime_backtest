@@ -1,6 +1,6 @@
 # S&P 500 Current-only Risk-State Future Shadow
 
-Generated UTC: `2026-12-24T04:36:54.957793+00:00`
+Generated UTC: `2026-12-25T04:17:00.656881+00:00`
 
 Stage: **COLLECTING**
 
@@ -29,7 +29,7 @@ Matured 20D observations: **49**
 ## Gate
 
 - ✅ **Infrastructure** — Frozen model/core/config integrity: `OK`
-- ❌ **Infrastructure** — Source-health OK rate >=95%: `68.1%`
+- ❌ **Infrastructure** — Source-health OK rate >=95%: `67.1%`
 - ⏳ **Current Risk-State** — Absolute Stress AUC >=0.60: `0.723`
 - ⏳ **Current Risk-State** — Phase-median Stress AUC >=0.55: `n/a`
 - ⏳ **Current Risk-State** — Stressrate Score<=40 minus Score>=60 >=5pp: `n/a`
