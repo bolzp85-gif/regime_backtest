@@ -1,2 +1,2 @@
 model_version,shadow_start_date,last_observation_date,observations_total,observations_eligible,matured_5d,matured_20d,matured_60d,latest_current_score,latest_model_d_score,latest_score_delta,generated_utc
-WTI_MODEL_D_FROZEN_2026-09-02_v1,2026-09-02,2026-12-30,85,85,78,63,23,32.0842852169656,21.96935693047219,-10.114928286493406,2026-12-31T03:55:55.176453+00:00
+WTI_MODEL_D_FROZEN_2026-09-02_v1,2026-09-02,2026-12-31,86,86,79,64,24,39.68026216817999,27.52945213564503,-12.150810032534963,2027-01-01T04:08:24.654386+00:00
